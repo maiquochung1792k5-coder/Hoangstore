@@ -1,0 +1,8 @@
+{
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ],
+    "appService.defaultWebAppToDeploy": "/subscriptions/e62f4f95-8000-4ba1-9226-5848aeef9fa0/resourceGroups/RG_ShoeStore_ANM/providers/Microsoft.Web/sites/hoangstoreb23",
+    "appService.deploySubpath": "."
+}

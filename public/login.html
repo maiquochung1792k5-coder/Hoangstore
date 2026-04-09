@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - Hoàng Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+  
+        .login-container {
+            max-width: 400px;
+            margin: 100px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        #error-message {
+            color: red;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h2>ĐĂNG NHẬP HỆ THỐNG</h2>
+
+        <form id="login-form">
+            <input type="text" id="email" name="email" placeholder="Email" required>
+            <input type="password" id="password" name="password" placeholder="Mật khẩu" required>
+
+            <button type="submit" id="loginBtn">Vào trang</button>
+        </form>
+
+        <div id="error-message"></div>
+        <div id="success-message" style="color: green;"></div>
+
+        <p style="margin-top: 15px;">
+            Chưa có tài khoản? <a href="register.html">Đăng ký ngay</a>
+        </p>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

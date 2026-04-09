@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký - PTIT Student Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>✨ ĐĂNG KÝ THÀNH VIÊN</h2>
+        
+        <input type="text" id="reg-username" placeholder="Tên đăng nhập">
+        <input type="email" id="reg-email" placeholder="Email">
+        <input type="password" id="reg-password" placeholder="Mật khẩu">
+        <input type="password" id="reg-confirm-password" placeholder="Nhập lại mật khẩu">
+        
+        <button onclick="handleRegister()">Đăng ký ngay</button>
+        
+        <p id="reg-message" style="color: red; margin-top: 10px; min-height: 20px;"></p>
+        
+        <p style="margin-top: 15px;">Đã có tài khoản? <a href="login.html">Đăng nhập ngay</a></p>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

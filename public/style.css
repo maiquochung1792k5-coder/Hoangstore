@@ -1,0 +1,71 @@
+/* 1. Cấu trúc chung */
+body { 
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    text-align: center; 
+    background: #f0f2f5; 
+    margin: 0; padding: 0; 
+}
+
+/* 2. Header & Nav xịn xò */
+header { 
+    background: linear-gradient(135deg, #0078d4, #005a9e); 
+    color: white; 
+    padding: 30px 20px; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+nav a:hover { color: #ffeb3b; text-decoration: underline; }
+
+/* 3. Trang chủ - Danh mục sản phẩm */
+#product-list { 
+    display: flex; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 25px; /* Thêm khoảng cách giữa các máy */
+    padding: 40px 20px; 
+}
+
+.product-card { 
+    background: white; 
+    padding: 20px; 
+    border-radius: 15px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+    width: 250px; /* Tăng kích thước tí cho sang */
+    transition: transform 0.3s;
+}
+.product-card:hover { transform: translateY(-10px); } /* Hiệu ứng bay lên khi di chuột */
+.product-card img { border-radius: 10px; object-fit: cover; }
+
+/* 4. Trang Login & Register */
+.login-container { 
+    margin-top: 80px; 
+    background: white; 
+    display: inline-block; 
+    padding: 40px; 
+    border-radius: 20px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+input { 
+    display: block; 
+    margin: 15px auto; 
+    padding: 12px; 
+    width: 280px; 
+    border: 1px solid #ddd; 
+    border-radius: 8px; 
+}
+
+/* 5. Nút bấm */
+button { 
+    background: #28a745; 
+    color: white; 
+    border: none; 
+    padding: 12px 30px; 
+    border-radius: 25px; 
+    cursor: pointer; 
+    font-weight: bold;
+    transition: background 0.3s;
+}
+button:hover { background: #218838; }
+
+/* 6. Footer cho chuyên nghiệp */
+footer { background: #333; color: white; padding: 20px; margin-top: 50px; }
